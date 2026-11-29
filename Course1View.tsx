@@ -37,7 +37,7 @@ import {
   PART11_CALCULATOR_ITEMS,
   PART11_CALCULATOR_FIGURES,
   PART11_CHECKLIST,
-} from '../data/course1Data';
+} from './data/course1Data';
 import {
   ClickTranslate,
   AnswerReveal,

@@ -28,7 +28,7 @@ import {
   GARDEN_INTERACTIVE_QUIZ,
   GARDEN_MEMORIZE_PHRASES,
   GARDEN_EVALUATION_ROWS,
-} from '../data/course3Data';
+} from './data/course3Data';
 import {
   ClickTranslate,
   AnswerReveal,

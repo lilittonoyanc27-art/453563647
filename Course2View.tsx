@@ -19,7 +19,7 @@ import {
   TEMA13_ORIGINAL_EXAM_QA,
   TEMA14_SIMULACRO_TEXT,
   TEMA14_EX2_18_FIGURES,
-} from '../data/course2Data';
+} from './data/course2Data';
 import {
   ClickTranslate,
   AnswerReveal,

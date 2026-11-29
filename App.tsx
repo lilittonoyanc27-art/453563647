@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { Languages, Eye, EyeOff } from 'lucide-react';
-import { StudyProvider } from './components/StudyPrimitives';
-import { Course1View } from './components/Course1View';
-import { Course2View } from './components/Course2View';
-import { Course3View } from './components/Course3View';
+import { StudyProvider } from './StudyPrimitives';
+import { Course1View } from './Course1View';
+import { Course2View } from './Course2View';
+import { Course3View } from './Course3View';
 
 type ActiveTab = 'course1' | 'course2' | 'course3';
 
