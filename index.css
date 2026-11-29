@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', 'Noto Serif Armenian', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans Armenian', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #1F140E;
+    background-color: #FFF8F1;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Interactive Spanish sentence: clean large ink with warm terracotta hover & accent rail */
+.es-interactive {
+  background-color: #FFFDFB;
+  border: 1px solid #FED7AA;
+  border-left: 4px solid #EA580C;
+  color: #1F140E;
+  transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 150ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.es-interactive:hover {
+  background-color: #FFF1E6;
+  border-color: #FB923C;
+  border-left-color: #C2410C;
+  box-shadow: 0 2px 8px rgba(234, 88, 12, 0.09);
+}
+
+.es-interactive-open {
+  background-color: #FFF4EA;
+  border-color: #FB923C;
+  border-left-color: #C2410C;
+}
+
+.es-heading-interactive {
+  color: #1F140E;
+  border-radius: 0.5rem;
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
+.es-heading-interactive:hover {
+  color: #C2410C;
+  background-color: #FFF1E6;
+}
+
+/* Highlighted underlined exam figurative expressions on light paper */
+.exam-underline {
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-color: #EA580C;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+  background-color: #FFEDD5;
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-weight: 700;
+  color: #9A3412;
+}
+
+@keyframes revealFade {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-reveal {
+  animation: revealFade 160ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-reveal {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
